@@ -3,6 +3,15 @@
   "homepage": "https://goldenflash.tech",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "18.x",
+    "npm": ">=8.0.0"
+  },
+  "overrides": {
+    "postcss-safe-parser": {
+      "postcss": "7.0.39"
+    }
+  },
   "dependencies": {
     "@craco/craco": "^6.1.1",
     "@tailwindcss/postcss7-compat": "^2.0.3",
@@ -52,7 +61,7 @@
     "autoprefixer": "^9.8.6",
     "chokidar": "^3.6.0",
     "concurrently": "^8.2.2",
-    "postcss": "^7.0.35",
+    "postcss": "7.0.39",
     "tailwindcss": "npm:@tailwindcss/postcss7-compat@^2.0.3"
   }
 }
