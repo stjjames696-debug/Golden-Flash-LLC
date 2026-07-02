@@ -1,0 +1,90 @@
+.testimonials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 370px;
+  margin: 0;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  word-wrap: break-word;
+  text-align: left;
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(59, 130, 246, 0.3);
+}
+
+.testimonial-message {
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Testimonials page extras */
+.top {
+  display: flex;
+  flex-flow: wrap;
+  margin: 0 50px;
+  width: auto;
+  justify-content: space-between;
+}
+
+.span {
+  margin: 2px;
+  width: 340px;
+  height: auto;
+  font-weight: bolder;
+  word-wrap: break-word;
+}
+
+.span p:first-child {
+  font-size: 35px;
+}
+
+.text {
+  color: black;
+}
+
+.rating {
+  display: block;
+  margin: 10px;
+}
+
+.rating > div {
+  text-align: center;
+  font-weight: bolder;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 3px;
+  background: rgb(126, 155, 248);
+}
+
+.rating > div > span {
+  margin: 10px;
+}
+
+.rate {
+  color: gold;
+}
+
+.rate > span {
+  margin: 2px;
+}
