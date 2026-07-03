@@ -27,7 +27,7 @@ const Navbar = () => {
         <div className="flex px-4 justify-between sm:py-2 pb-1 items-center w-full sm:w-auto">
           <Link to="/" className="flex items-center gap-2">
             <img src={logo} alt={`${COMPANY.legalName} logo`} className="site-logo" />
-            <span className="font-bold text-blue-600 text-lg tracking-tight hidden sm:inline">
+            <span className="font-bold text-brand text-lg tracking-tight hidden sm:inline">
               {COMPANY.legalName}
             </span>
           </Link>
