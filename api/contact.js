@@ -1,11 +1,11 @@
 const nodemailer = require("nodemailer");
 
-const MAIL_TO = process.env.MAIL_TO || "contact@example.com";
+const MAIL_TO = process.env.MAIL_TO || "admin@goldenflash.tech";
 
 const getTransporter = () => {
   if (process.env.SMTP_PASS) {
     return nodemailer.createTransport({
-      host: process.env.SMTP_HOST || "smtp.example.com",
+      host: process.env.SMTP_HOST || "smtp.goldenflash.tech",
       port: parseInt(process.env.SMTP_PORT || "587", 10),
       secure: false,
       auth: {

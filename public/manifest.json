@@ -1,6 +1,6 @@
 {
   "short_name": "GoldenFlash",
-  "name": "GoldenFlash LLC",
+  "name": "GoldenFlash LLC — goldenflash.tech",
   "icons": [
     {
       "src": "favicon.ico",
@@ -18,7 +18,8 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
+  "start_url": "https://goldenflash.tech/",
+  "scope": "https://goldenflash.tech/",
   "display": "standalone",
   "theme_color": "#1D3FB5",
   "background_color": "#f8fafc"

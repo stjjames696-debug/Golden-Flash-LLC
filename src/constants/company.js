@@ -2,6 +2,8 @@ export const COMPANY = {
   name: "GoldenFlash",
   legalName: "GoldenFlash LLC",
   tagline: "IT & MVP Consulting for Startups and Small Businesses",
+  domain: "goldenflash.tech",
+  url: "https://goldenflash.tech",
   address: {
     line1: "31-33 33rd St #2b",
     city: "Astoria",
@@ -12,7 +14,7 @@ export const COMPANY = {
   },
   founded: "June 2026",
   founder: "Michael Botkin",
-  email: "contact@example.com",
+  email: "admin@goldenflash.tech",
 };
 
 export const POLICY_SECTIONS = [
