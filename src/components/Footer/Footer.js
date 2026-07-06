@@ -51,11 +51,6 @@ const Footer = () => {
               <p className="mt-2">Founded {COMPANY.founded}</p>
               <p>Founder: {COMPANY.founder}</p>
               <p className="mt-2">
-                <a href={COMPANY.url} className="text-brand hover:underline">
-                  {COMPANY.domain}
-                </a>
-              </p>
-              <p className="mt-1">
                 <a href={`mailto:${COMPANY.email}`} className="text-brand hover:underline">
                   {COMPANY.email}
                 </a>

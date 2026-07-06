@@ -5,8 +5,8 @@ const nodemailer = require("nodemailer");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const MAIL_TO = process.env.MAIL_TO || "admin@goldenflash.tech";
-const SITE_URL = process.env.SITE_URL || "https://goldenflash.tech";
+const MAIL_TO = process.env.MAIL_TO || "contact@example.com";
+const SITE_URL = process.env.SITE_URL || "http://localhost:3001";
 
 app.use(cors());
 app.use(express.json());
@@ -15,7 +15,7 @@ app.use(express.urlencoded({ extended: true }));
 const getTransporter = () => {
   if (process.env.SMTP_PASS) {
     return nodemailer.createTransport({
-      host: process.env.SMTP_HOST || "smtp.goldenflash.tech",
+      host: process.env.SMTP_HOST || "smtp.example.com",
       port: parseInt(process.env.SMTP_PORT || "587", 10),
       secure: false,
       auth: {
